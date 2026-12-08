@@ -1,0 +1,101 @@
+﻿Attempts,Phases,Result,Cause of Death,Resurrection used?,improvement focus,How well I applied it,Furthest Phase
+1,Phase 1,Defeat,Missed deflection,0,General Survival,Good,Phase 1
+2,Phase 1,Defeat,Failed sweep counter,0,Deflections,Partial,Phase 1
+3,Phase 0,Defeat,Posture broken,0,Sweep attacks,Good,Phase 1
+4,Phase 0,Defeat,Posture broken,0,Posture management,Poor,Phase 1
+5,Phase 0,Defeat,Failed Mikiri Counter,1,Posture management,Partial,Phase 1
+6,Phase 0,Defeat,Posture broken,0,Posture management,Poor,Phase 1
+7,Phase 0,Defeat,Failed Mikiri Counter,0,Posture management,Partial,Phase 1
+8,Phase 1,Defeat,Missed deflection,1,Mikiri Counters,Partial,Phase 1
+9,Phase 0,Defeat,Posture broken,0,Posture management,Poor,Phase 1
+10,Phase 1,Defeat,Missed dodge,0,Posture management,Partial,Phase 1
+11,Phase 0,Defeat,Missed deflection,0,Posture management,Partial,Phase 1
+12,Phase 1,Defeat,Missed deflection,0,Deflections,Poor,Phase 1
+13,Phase 0,Defeat,Missed deflection,0,Deflections,Poor,Phase 1
+14,Phase 1,Defeat,Missed deflection,0,Deflections,Partial,Phase 1
+15,Phase 0,Defeat,Posture broken,0,Deflections,Good,Phase 1
+16,Phase 1,Defeat,Missed deflection,1,Posture management,Poor,Phase 1
+17,Phase 0,Defeat,Missed deflection,1,Posture management,Partial,Phase 1
+18,Phase 2,Defeat,Failed sweep counter,0,Posture management,Partial,Phase 2
+19,Phase 0,Defeat,Missed deflection,1,Posture management,Poor,Phase 2
+20,Phase 0,Defeat,Failed Mikiri Counter,1,Posture management,Partial,Phase 2
+21,Phase 1,Defeat,Missed deflection,0,Posture management,Good,Phase 2
+22,Phase 2,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+23,Phase 2,Defeat,Failed Mikiri Counter,1,Deflections,Partial,Phase 2
+24,Phase 0,Defeat,Missed deflection,1,Deflections,Poor,Phase 2
+25,Phase 1,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+26,Phase 0,Defeat,Missed deflection,0,Deflections,Partial,Phase 2
+27,Phase 1,Defeat,Failed sweep counter,1,Deflections,Good,Phase 2
+28,Phase 1,Defeat,Failed sweep counter,1,Deflections,Partial,Phase 2
+29,Phase 1,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+30,Phase 2,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+31,Phase 1,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+32,Phase 2,Defeat,Posture broken,2,Deflections,Good,Phase 2
+33,Phase 1,Defeat,Missed dodge,1,Deflections,Good,Phase 2
+34,Phase 1,Defeat,Missed deflection,1,Deflections,Partial,Phase 2
+35,Phase 1,Defeat,Failed Mikiri Counter,2,Deflections,Partial,Phase 2
+36,Phase 1,Defeat,Missed dodge,1,Deflections,Good,Phase 2
+37,Phase 1,Defeat,Missed dodge,1,General Survival,Partial,Phase 2
+38,Phase 1,Defeat,Missed dodge,1,General Survival,Poor,Phase 2
+39,Phase 1,Defeat,Failed sweep counter,1,General Survival,Partial,Phase 2
+40,Phase 2,Defeat,Posture broken,1,Deflections,Partial,Phase 2
+41,Phase 0,Defeat,Failed sweep counter,0,Posture management,Partial,Phase 2
+42,Phase 2,Defeat,Failed Mikiri Counter,2,Mikiri Counters,Partial,Phase 2
+43,Phase 1,Defeat,Failed sweep counter,1,Sweep attacks,Poor,Phase 2
+44,Phase 1,Defeat,Other/Unknown,1,Attack openings,Partial,Phase 2
+45,Phase 0,Defeat,Missed dodge,0,Deflections,Partial,Phase 2
+46,Phase 0,Defeat,Missed dodge,1,Posture management,Partial,Phase 2
+47,Phase 1,Defeat,Other/Unknown,1,Deflections,Poor,Phase 2
+48,Phase 1,Defeat,Missed deflection,1,Deflections,Poor,Phase 2
+49,Phase 1,Defeat,Missed deflection,2,Deflections,Poor,Phase 2
+50,Phase 2,Defeat,Failed Mikiri Counter,0,Deflections,Partial,Phase 2
+51,Phase 1,Defeat,Missed dodge,1,Deflections,Partial,Phase 2
+52,Phase 1,Defeat,Posture broken,1,General Survival,Partial,Phase 2
+53,Phase 2,Defeat,Missed deflection,2,Posture management,Partial,Phase 2
+54,Phase 3,Defeat,Missed deflection,0,Posture management,Partial,Phase 3
+55,Phase 2,Defeat,Failed Mikiri Counter,0,General Survival,Good,Phase 3
+56,Phase 2,Defeat,Other/Unknown,0,Posture management,Poor,Phase 3
+57,Phase 1,Defeat,Failed sweep counter,2,Sweep attacks,Poor,Phase 3
+58,Phase 1,Defeat,Missed deflection,1,Posture management,Partial,Phase 3
+59,Phase 1,Defeat,Missed dodge,1,Deflections,Poor,Phase 3
+60,Phase 1,Defeat,Missed dodge,1,Mikiri Counters,Partial,Phase 3
+61,Phase 3,Defeat,Failed sweep counter,1,Sweep attacks,Partial,Phase 3
+62,Phase 1,Defeat,Missed dodge,2,Deflections,Partial,Phase 3
+63,Phase 1,Defeat,Posture broken,2,General Survival,Poor,Phase 3
+64,Phase 1,Defeat,Failed Mikiri Counter,1,General Survival,Good,Phase 3
+65,Phase 1,Defeat,Posture broken,1,General Survival,Poor,Phase 3
+66,Phase 1,Defeat,Missed dodge,2,Deflections,Partial,Phase 3
+67,Phase 1,Defeat,Missed dodge,2,General Survival,Poor,Phase 3
+68,Phase 1,Defeat,Failed Mikiri Counter,2,Attack openings,Poor,Phase 3
+69,Phase 3,Defeat,Missed deflection,1,Sweep attacks,Good,Phase 3
+70,Phase 1,Defeat,Missed dodge,2,Posture management,Poor,Phase 3
+71,Phase 1,Defeat,Failed sweep counter,1,Posture management,Partial,Phase 3
+72,Phase 2,Defeat,Posture broken,1,Attack openings,Partial,Phase 3
+73,Phase 2,Defeat,Missed deflection,2,Deflections,Good,Phase 3
+74,Phase 2,Defeat,Missed deflection,0,Posture management,Good,Phase 3
+75,Phase 1,Defeat,Failed sweep counter,0,Deflections,Poor,Phase 3
+76,Phase 1,Defeat,Missed dodge,2,Deflections,Good,Phase 3
+77,Phase 2,Defeat,Failed sweep counter,1,Mikiri Counters,Good,Phase 3
+78,Phase 1,Defeat,Posture broken,1,Attack openings,Partial,Phase 3
+79,Phase 1,Defeat,Posture broken,0,General Survival,Partial,Phase 3
+80,Phase 3,Defeat,Failed lightning reversal,1,Mikiri Counters,Partial,Phase 3
+81,Phase 2,Defeat,Failed Mikiri Counter,2,Attack openings,Partial,Phase 3
+82,Phase 2,Defeat,Missed dodge,0,Attack openings,Partial,Phase 3
+83,Phase 2,Defeat,Other/Unknown,2,Mikiri Counters,Good,Phase 3
+84,Phase 3,Defeat,Missed dodge,1,Posture management,Partial,Phase 3
+85,Phase 2,Defeat,Failed sweep counter,2,Attack openings,Partial,Phase 3
+86,Phase 3,Defeat,Failed lightning reversal,2,Attack openings,Good,Phase 3
+87,Phase 3,Defeat,Failed Mikiri Counter,2,Attack openings,Good,Phase 3
+88,Phase 2,Defeat,Posture broken,1,Attack openings,Partial,Phase 3
+89,Phase 3,Defeat,Missed dodge,1,Deflections,Poor,Phase 3
+90,Phase 2,Defeat,Failed Mikiri Counter,2,Mikiri Counters,Partial,Phase 3
+91,Phase 1,Defeat,Failed sweep counter,0,Attack openings,Poor,Phase 3
+92,Phase 2,Defeat,Failed sweep counter,2,Posture management,Good,Phase 3
+93,Phase 3,Defeat,Failed sweep counter,1,General Survival,Good,Phase 3
+94,Phase 1,Defeat,Missed deflection,0,Deflections,Partial,Phase 3
+95,Phase 3,Defeat,Missed deflection,2,General Survival,Partial,Phase 3
+96,Phase 2,Defeat,Failed sweep counter,1,Mikiri Counters,Partial,Phase 3
+97,Phase 1,Defeat,Posture broken,1,Attack openings,Partial,Phase 3
+98,Phase 1,Defeat,Missed dodge,0,Deflections,Good,Phase 3
+99,Phase 3,Defeat,Failed lightning reversal,1,Lightning reversals,Partial,Phase 3
+100,Phase 1,Defeat,Failed Mikiri Counter,2,Deflections,Partial,Phase 3
